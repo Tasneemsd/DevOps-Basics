@@ -1,0 +1,129 @@
+--------------------------------------------------------------  
+				GIT-INSTALL
+--------------------------------------------------------------
+apt-get install git -y   (ubentu)
+
+yum install git -y (centos)
+
+https://git-scm.com/download/win  (windows)
+
+----------------------------------------------------------------
+				GIT-Commands
+----------------------------------------------------------------
+
+git config --global user.name "venkat"
+
+git config --global user.email "gujjula.subbareddy@gmail.com"
+
+//who did the changes ,what chnages and at what time
+
+git config --list
+
+mkdir NITWS
+
+cd NITWS
+
+
+
+ls -ltr
+
+git init   (initialing git and reconise all the git commands, git strts tracking)
+
+ls  -latr    // to see the hidden  files      .git  created after git init
+
+touch sample.java
+touch test.rb
+touch hello.txt
+
+
+
+git add sample.java
+
+git status
+
+git add .    //add all the files at a time
+
+
+git status
+
+git commit -m "first commit"
+
+
+git log    // various commits made
+
+git show commitid //to see the list of files aspart of the commit
+
+======================================================================
+              GIT HUB
+======================================================================
+goto   https://github.com/
+Cretae account and Signin to the https://github.com/
+create repository
+
+=========================================================================
+LOCAL REPO to GITHUB
+=========================================================================
+git remote add venkat https://github.com/nakshu987/gitb18.git 
+
+//alias name (venkat) to the repo
+
+		
+git push venkat master   //pushing your local repo files to githubrepo to mster branch
+
+
+
+git clone https://github.com/subbu1223/DevopsDaily  //git clone into newrepo/folder
+
+git fetch venkat master //workspace won't modify..but sync with remote
+
+git pull venkat master  //workspace update remote files..also sync wit remote
+
+
+======================================================================================================================
+
+======================================================================================
+GIT BRANCHING
+======================================================================================
+All the branches (master and branches ) will reside on same path 
+
+system path is same for all branches.You can consider branches are virtual portels
+(multiple copies of master)
+
+touch code1.java
+touch code2.java
+touch file1.class
+
+git branch
+git branch branch1
+git branch     //List of branches
+
+git checkout branch1
+
+ls -ltr
+
+touch code3.java
+touch file2.class
+
+git add . and git commit -m "branch1commit"
+
+ls -ltr
+
+
+git checkout master
+
+git merge branch1
+
+ls -ltr
+
+git branch child2         git checkout child2
+above 2 commads combine into single command like below
+
+git checkout -b child2       //combined branch creation and login to branch
+
+git branch -d  branch1       //del  merged branches
+git branch -D  branch2      //del unmerged branch
+
+
+
+
+
